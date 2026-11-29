@@ -1,5 +1,5 @@
 Counters and Shift Registers
-This repository contains Verilog RTL designs and testbenches for basic
+This folder contains Verilog RTL designs and testbenches for basic
 counters and shift registers.
 Contents
 Counters
@@ -15,6 +15,8 @@ RTL designs are included for:
 - SIPO (Serial-In Parallel-Out)
 - PISO (Parallel-In Serial-Out)
 - PIPO (Parallel-In Parallel-Out)
+- UP counter
+- Down counter
 Testbenches are included for the shift-register RTL designs.
 Project Status
 - RTL source code is included for all listed counters and shift
@@ -24,7 +26,7 @@ Project Status
   been added yet.
 Tools
 The Verilog RTL and testbenches can be compiled and simulated using a
-Verilog simulator such as ModelSim or Questa.
+Verilog simulator such as ModelSim.
 Usage
 1. Open the RTL and corresponding testbench files in your Verilog
    development environment.
@@ -32,5 +34,5 @@ Usage
 3. Compile the testbench.
 4. Simulate the testbench and inspect the output signals or waveforms.
 Note
-This repository currently includes RTL designs and testbenches.
+This currently includes RTL designs and testbenches.
 Simulation result screenshots or waveform files are not included yet.

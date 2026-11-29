@@ -1,7 +1,7 @@
 //right shift and gives lsb output
-module siso(clk,rst,q,out);
+module siso(clk,rst,out);
   input clk,rst;
-  output reg [3:0]q;
+  reg [3:0]q;
   output out;
   always@(posedge clk or negedge rst) begin
     if(rst)

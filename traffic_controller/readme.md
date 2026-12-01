@@ -81,13 +81,8 @@ traffic_controller #(
 
 ---
 
-## Simulation & Verification
+## Verification
 
-### Running with Icarus Verilog (`iverilog`)
-```bash
-iverilog -o traffic_sim traffic_controller.v traffic_controller_tb.v
-vvp traffic_sim
-```
 
 ### Verification Checklist
 - [ ] **Reset Behavior:** Asserting `rst` immediately forces `A_GREEN` (`light_a = Green`, `light_b = Red`) and resets the internal timer.

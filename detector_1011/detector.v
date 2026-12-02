@@ -16,15 +16,17 @@ ps<=ns;
 end
 
 always@(*) begin
+ns=ps;
+out=1'b0;
 case(ps)
-s0: begin ns=(in==1)?s1:s0; out=0;end
-s1: begin ns=(in==0)?s2:s2;out=0; end
-s2: begin ns=(in==1)?s3:s0;out=0;end
-s3: begin if(ns==1) begin
+s0: begin ns=(in==1)?s1:s0; end
+s1: begin ns=(in==0)?s2:s1; end
+s2: begin ns=(in==1)?s3:s0;end
+s3: begin if(in==1) begin
 ns=s0;out=1'b1;
 end
 else
-ns=s2;out=1'b0; end
+ns=s2; end
 endcase
 end
 endmodule
